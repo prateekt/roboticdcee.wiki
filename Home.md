@@ -1,1 +1,1 @@
-Welcome to the roboticdcee wiki!
+Here is the wiki for the Robotic DCEE project. There are tips for getting your hardware and software configuration running on real robots!
